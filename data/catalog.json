@@ -1,8 +1,16 @@
 {
   "channelId": "UCebUIqV2bAL9L2e_apvQSFw",
-  "updatedAt": "2026-12-02T21:45:17.193771+00:00",
+  "updatedAt": "2026-12-07T15:48:11.821073+00:00",
   "source": "YouTube Atom feed + oEmbed verification",
   "tracks": [
+    {
+      "id": "2s_znEYPK60",
+      "title": "Creators of Fire - \"Deocida\" (Chiptune Music)",
+      "thumbnail": "https://i.ytimg.com/vi/2s_znEYPK60/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=2s_znEYPK60",
+      "publishedAt": "2026-12-07T14:00:34+00:00",
+      "verifiedAt": "2026-12-07T15:48:11.821073+00:00"
+    },
     {
       "id": "PgZD7T3vUTw",
       "title": "Creators of Fire - Grinderaria",
@@ -123,7 +131,7 @@
       "thumbnail": "https://i.ytimg.com/vi/q6mD0xi3KSg/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=q6mD0xi3KSg",
       "publishedAt": "2026-09-07T19:39:24+00:00",
-      "verifiedAt": "2026-10-13T14:24:56.348848+00:00",
+      "verifiedAt": "2026-12-07T15:48:11.821073+00:00",
       "duration": 318
     },
     {
