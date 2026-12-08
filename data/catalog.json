@@ -1,8 +1,32 @@
 {
   "channelId": "UCebUIqV2bAL9L2e_apvQSFw",
-  "updatedAt": "2026-12-07T15:48:11.821073+00:00",
+  "updatedAt": "2026-12-08T05:12:54.682343+00:00",
   "source": "YouTube Atom feed + oEmbed verification",
   "tracks": [
+    {
+      "id": "GXBA95N9tDE",
+      "title": "Creators of Fire - \"Phonk Do Deocida [Super Slowed]\" (Phonk Music)",
+      "thumbnail": "https://i.ytimg.com/vi/GXBA95N9tDE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=GXBA95N9tDE",
+      "publishedAt": "2026-12-08T04:15:12+00:00",
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00"
+    },
+    {
+      "id": "hFCg1WEdQbg",
+      "title": "Creators of Fire - \"Phonk Do Deocida [Slowed]\" (Phonk Music)",
+      "thumbnail": "https://i.ytimg.com/vi/hFCg1WEdQbg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=hFCg1WEdQbg",
+      "publishedAt": "2026-12-08T00:15:10+00:00",
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00"
+    },
+    {
+      "id": "zDSzbVIMvgg",
+      "title": "Creators of Fire - \"Phonk Do Deocida\" (Phonk Music)",
+      "thumbnail": "https://i.ytimg.com/vi/zDSzbVIMvgg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zDSzbVIMvgg",
+      "publishedAt": "2026-12-07T23:15:18+00:00",
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00"
+    },
     {
       "id": "2s_znEYPK60",
       "title": "Creators of Fire - \"Deocida\" (Chiptune Music)",
@@ -105,7 +129,7 @@
       "thumbnail": "https://i.ytimg.com/vi/efzfHZMV_6k/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=efzfHZMV_6k",
       "publishedAt": "2026-10-12T20:45:09+00:00",
-      "verifiedAt": "2026-10-13T14:24:56.348848+00:00"
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00"
     },
     {
       "id": "yq3uqw1niak",
@@ -113,7 +137,7 @@
       "thumbnail": "https://i.ytimg.com/vi/yq3uqw1niak/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=yq3uqw1niak",
       "publishedAt": "2026-09-24T13:05:13+00:00",
-      "verifiedAt": "2026-10-13T14:24:56.348848+00:00",
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00",
       "duration": 352
     },
     {
@@ -122,7 +146,7 @@
       "thumbnail": "https://i.ytimg.com/vi/OADGmUKvJ88/hqdefault.jpg",
       "url": "https://www.youtube.com/watch?v=OADGmUKvJ88",
       "publishedAt": "2026-09-10T09:15:25+00:00",
-      "verifiedAt": "2026-10-13T14:24:56.348848+00:00",
+      "verifiedAt": "2026-12-08T05:12:54.682343+00:00",
       "duration": 138
     },
     {
